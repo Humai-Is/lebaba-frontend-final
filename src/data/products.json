@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "name": "ტყავის ხელჩანთა",
+    "category": "აქსესუარები",
+    "description": "სტილური ტყავის ხელჩანთა ტევადი სათავსოთი.",
+    "price": 79.99,
+    "oldPrice": 99.99,
+    "image": "https://images.unsplash.com/photo-1512201078372-9c6b2a0d528a?q=80&w=2073&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "შავი",
+    "rating": 4.5,
+    "author":"admin"
+  },
+  {
+    "id": 2,
+    "name": "საღამოს კაბა",
+    "category": "კაბა",
+    "description": "ელეგანტური საღამოს კაბა განსაკუთრებული შემთხვევებისთვის",
+    "price": 149.99,
+    "oldPrice": 199.99,
+    "image": "https://images.unsplash.com/photo-1568251188392-ae32f898cb3b?q=80&w=2062&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "წითელი",
+    "rating": 4.0
+  },
+  {
+    "id": 3,
+    "name": "ოქროს ყელსაბამი",
+    "category": "სამკაულები",
+    "description": "დახვეწილი ოქროს ყელსაბამი რთული ორნამენტებით.",
+    "price": 199.99,
+    "image": "https://images.unsplash.com/photo-1631097969294-c38afba59496?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "ოქროსფერი",
+    "rating": 2
+  },
+  {
+    "id": 4,
+    "name": "გლუვი ტუჩსაცხი",
+    "category": "კოსმეტიკა",
+    "description": "მდგრადი გლუვი ტუჩსაცხი სხვადასხვა ტონალობაში.",
+    "price": 19.99,
+    "image": "https://images.unsplash.com/photo-1631214500115-598fc2cb8d2d?q=80&w=1925&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "წითელი",
+    "rating": 4.2
+  },
+  {
+    "id": 5,
+    "name": "აბრეშუმის შარფი",
+    "category": "აქსესუარები",
+    "description": "აბრეშუმის მდიდრული შარფი მკვეთრი ფერებით.",
+    "price": 29.99,
+    "oldPrice": 39.99,
+    "image": "https://images.unsplash.com/photo-1485527691629-8e370684924c?q=80&w=2074&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "ლურჯი",
+    "rating": 3
+  },
+  {
+    "id": 6,
+    "name": "კოქტეილის კაბა",
+    "category": "კაბა",
+    "description": "ელეგანტური კოქტეილის კაბა წვეულებებისა და ღონისძიებებისთვის.",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=2073&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "შავი",
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "name": "ბრილიანტის საყურეები",
+    "category": "სამკაულები",
+    "description": "ბრილიანტის მოკაშკაშე საყურეები, რომლებიც ნებისმიერ სამოსს ელეგანტურობას მატებს.",
+    "price": 299.99,
+    "oldPrice": 349.99,
+    "image": "https://images.unsplash.com/photo-1587467442586-7bcc51828a10?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "ვერცხლისფერი",
+    "rating": 5
+  },
+  {
+    "id": 8,
+    "name": "ტონალური კრემი",
+    "category": "კოსმეტიკა",
+    "description": "მაღალი დაფარვის ტონალური კრემი იდეალური შედეგისთვის",
+    "price": 39.99,
+    "image": "https://images.unsplash.com/photo-1599733589046-10c005739ef9?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "ბეჟი",
+    "rating": 4.1
+  },
+  {
+    "id": 9,
+    "name": "მზის სათვალე",
+    "category": "აქსესუარები",
+    "description": "მოდური მზის სათვალე UV დაცვით",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "შავი",
+    "rating": 4.6
+  },
+  {
+    "id": 10,
+    "name": "ყოველდღიური შარვალი",
+    "category": "კაბა",
+    "description": "კომფორტული მაქსის კაბა ყოველდღიური გასეირნებისთვის",
+    "price": 59.99,
+    "oldPrice": 79.99,
+    "image": "https://plus.unsplash.com/premium_photo-1664298355914-bc65d2c9af64?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "color": "მწვანე",
+    "rating": 3
+  }
+]
